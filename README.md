@@ -1,16 +1,9 @@
-# stockmarket
+# Stock Market App
 
-A new Flutter project.
+A simple real-time stock tracking app built with **Flutter**.
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Features
+- Real-time stock prices and news using APIs.
+- Detailed company stock pages with charts, tables, and key metrics.
+- View stock trends for 1 day, 1 month, 3 months, or 1 year.
+- Currency conversion and dynamic visuals (e.g., red for negative trends.)
